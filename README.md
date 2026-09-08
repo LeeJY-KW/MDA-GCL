@@ -1,4 +1,11 @@
-# KBS] Adversarial Graph Contrastive Learning with Topology-Aware Multimodal Fusion for Cross-Domain Emotion Recognition
+# Adversarial Graph Contrastive Learning with Topology-Aware Multimodal Fusion for Cross-Domain Emotion Recognition
+
+## Status
+
+| Item | Status |
+|---|---|
+| Research | Accepted · Knowledge-Based Systems 2026 |
+| Implementation | Model, training, and evaluation; precomputed features required |
 
 <div align="center">
 
@@ -38,7 +45,7 @@ The graph represents similarities between temporal sample windows. It is not an 
 
 ![MDA-GCL architecture](figures/architecture.png)
 
-*Paper Figure 1. SSNF constructs a sample affinity graph; graph contrastive learning and a gradient-reversal domain classifier regularize the shared encoder.*
+*SSNF constructs a sample affinity graph; graph contrastive learning and a gradient-reversal domain classifier regularize the shared encoder.*
 
 ## Results
 
@@ -67,7 +74,7 @@ Without SSNF, the model uses the paper's naive base-graph fusion while retaining
 
 ![MDA-GCL confusion matrices](figures/confusion-matrices.png)
 
-*Paper Figure 2. Left to right: SEED-IV cross-session, SEED-IV cross-subject, SEED-V cross-session, and SEED-V cross-subject.*
+*Left to right: SEED-IV cross-session, SEED-IV cross-subject, SEED-V cross-session, and SEED-V cross-subject.*
 
 </details>
 
@@ -81,7 +88,7 @@ MDA-GCL/
 └── pyproject.toml
 ```
 
-Datasets, preprocessing code, checkpoints, and experiment logs are not included. Feature arrays must be supplied separately. The figures and tables above report the supplied paper results; the README update does not rerun the benchmarks.
+Datasets, preprocessing code, checkpoints, and experiment logs are not included. Feature arrays must be supplied separately. 
 
 ## Installation
 
@@ -150,7 +157,7 @@ Available configurations:
 
 Use the configuration matching the dataset and evaluation protocol. The CLI implementation is in [`src/mda_gcl/cli.py`](src/mda_gcl/cli.py).
 
-## Evaluation contract
+## Evaluation protocol
 
 - Source and target feature views are standardized **separately** for every fold.
 - Target feature statistics may be used transductively.
